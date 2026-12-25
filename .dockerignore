@@ -1,0 +1,36 @@
+# Virtual environments & git
+.venv/
+venv/
+ENV/
+.git/
+.gitignore
+
+# Secrets & local env
+.env
+.env.*
+
+# Python bytecode & test/build caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Runtime databases & generated evaluation reports
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+eval/reports/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
